@@ -136,7 +136,7 @@ export default function Footer() {
           <p className="font-body text-white/30 text-xs">
             © {new Date().getFullYear()} Dr. Andrés Vega — Todos los derechos reservados.
           </p>
-          <a href="https://alicbarandica.dev" target="_blank" rel="noopener noreferrer"
+          <a href="https://alicbarandicadev.vercel.app/" target="_blank" rel="noopener noreferrer"
             className="font-body text-white/30 text-[10px] hover:text-cyan-400 transition-colors duration-300">
             Dev. <span className="font-semibold">Alic Barandica</span>
           </a>
